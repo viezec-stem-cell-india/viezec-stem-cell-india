@@ -1,16 +1,14 @@
-## Hi there 👋
+# Viezec Stem Cell Insights
 
-<!--
-**viezec-stem-cell-india/viezec-stem-cell-india** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Plain-language information on regenerative medicine, including stem cell
+research for spinal cord injury, Parkinson's, retinitis pigmentosa and
+other conditions. Based in Delhi, India.
 
-Here are some ideas to get you started:
+## Resources
+- Website: https://www.viezec.com/
+- Guide: Stem cell therapy for spinal cord injury in India
+  https://www.viezec.com/diseases/orthopedic/stem-cell-treatment-for-spinal-cord-in-delhi-india/
+- Newsletter: https://stemcellsindia.substack.com/
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+*For information only. Not medical advice. Stem cell therapy for many
+conditions is investigational.*
